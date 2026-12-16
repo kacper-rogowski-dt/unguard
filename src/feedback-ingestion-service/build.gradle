@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.22'
+    implementation 'org.apache.tomcat.embed:tomcat-embed-core:11.0.25'
     implementation 'org.springframework.boot:spring-boot-starter-restclient'
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
     testImplementation 'org.springframework.boot:spring-boot-starter-restclient-test'
