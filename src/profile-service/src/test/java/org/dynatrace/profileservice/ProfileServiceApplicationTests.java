@@ -16,14 +16,25 @@
 
 package org.dynatrace.profileservice;
 
+import org.apache.catalina.util.ServerInfo;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
+
+import static org.assertj.core.api.Assertions.assertThat;
 
 @SpringBootTest
 class ProfileServiceApplicationTests {
 
     @Test
     void contextLoads() {
+    }
+
+    @Test
+    void tomcatVersionIncludesDigestAuthenticationFix() {
+        String[] version = ServerInfo.getServerNumber().split("\\.");
+        assertThat(version[0]).isEqualTo("9");
+        assertThat(version[1]).isEqualTo("0");
+        assertThat(Integer.parseInt(version[2])).isGreaterThanOrEqualTo(118);
     }
 
 }
