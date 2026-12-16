@@ -13,6 +13,8 @@ repositories {
 	mavenCentral()
 }
 
+ext['tomcat.version'] = '9.0.121'
+
 dependencies {
 	// https://mvnrepository.com/artifact/org.apache.httpcomponents/httpcore
 	// WARNING this is a version of httpcore that is vulnerable to CLRF injection in HTTP headers
